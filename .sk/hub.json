@@ -1,0 +1,24 @@
+{
+  "titulo": "mini-sk-pc-limpo",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "app/index.html",
+      "nome": "Mini SK JS",
+      "desc": "",
+      "on": true,
+      "icone": "app/icons/icon-192.png"
+    },
+    {
+      "path": "electron/navegador.html",
+      "nome": "🌐 Navegador — Mini SK",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}
